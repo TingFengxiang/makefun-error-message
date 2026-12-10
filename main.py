@@ -4,4 +4,9 @@
 Prints the entry text.
 """
 
-print("""ERROR 0xCOFFEE: Your brain has run out of memory; please insert a nap and restart your personality.""")
+# The error: the code, the problem, the fix.
+CODE = "ERROR 0xCOFFEE:"
+PROBLEM = "Your brain has run out of memory;"
+FIX = "please insert a nap and restart your personality."
+
+print(f"{CODE} {PROBLEM} {FIX}")
